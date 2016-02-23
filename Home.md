@@ -43,6 +43,32 @@ url: /company_info_list
 url: /company_info_list?id=?
 ```
 
+####회사정보 받아오기 페이징
+```
+url: /company_info_list
+```
+회사아이디 이용하여 다일 항목 받아오기.
+
+매개변수 page .
+
+값은 숫자..
+```
+url: /company_info_list?page=?
+```
+
+####회사정보 전체갯수.
+```
+url: /company_info_list
+```
+회사아이디 이용하여 다일 항목 받아오기.
+
+매개변수 count .
+
+값은 true.
+```
+url: /company_info_list?count=true
+```
+
 ####회사정보 update
 
 파라미터 
