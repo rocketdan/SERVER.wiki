@@ -89,7 +89,7 @@ tour_num,sub_num,type,company_reg_date,
 
 tel_num,tel2_num,fax_num,fax2_num,post_address,accounts
 
-adress,work_location,sub_id
+adress,work_location,sub_id,accounts
 
 각 항목을 제외시 널값으로 적용됨.
 sub_id는 seq_id의 외례 키로 
