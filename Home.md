@@ -56,9 +56,13 @@ tour_num,sub_num,type,company_reg_date,
 
 tel_num,tel2_num,fax_num,fax2_num,post_address,
 
-adress,work_location
+adress,work_location,accounts
 
 각 항목을 제외시 널값으로 적용됨.
+
+
+accounts 변수는 JSON.stringify(값)  들어감.
+ex) accounts = JSON.stringify([{bank_name:"서경석은행",account_num:"123-123-123",account_auth:"서경석",note:"은행계좌"}]);
 
 
 ```
@@ -83,13 +87,17 @@ company_name,ceo_name,company_num,company2_num,
 
 tour_num,sub_num,type,company_reg_date,
 
-tel_num,tel2_num,fax_num,fax2_num,post_address,
+tel_num,tel2_num,fax_num,fax2_num,post_address,accounts
 
 adress,work_location,sub_id
 
 각 항목을 제외시 널값으로 적용됨.
 sub_id는 seq_id의 외례 키로 
 seq_id에 종속 되는 구조로 설정됨.
+
+accounts 변수는 JSON.stringify(값)  들어감.
+ex) accounts = JSON.stringify([{bank_name:"서경석은행",account_num:"123-123-123",account_auth:"서경석",note:"은행계좌"}]);
+
 
 ```
 url: /company_info_list/insert
